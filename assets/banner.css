@@ -1,0 +1,35 @@
+.shop-closures-banner {
+	background: var(--sc-bg, #1f2937);
+	color: var(--sc-fg, #fff);
+	padding: 10px 16px;
+	text-align: center;
+	font-size: 15px;
+	line-height: 1.5;
+	position: relative;
+	z-index: 9999;
+}
+.shop-closures-banner--bottom {
+	position: fixed;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	box-shadow: 0 -2px 10px rgba(0, 0, 0, .15);
+}
+.shop-closures-banner__preview {
+	background: rgba(255, 255, 255, .2);
+	border-radius: 4px;
+	padding: 1px 6px;
+	margin-right: 6px;
+	font-size: 12px;
+	text-transform: uppercase;
+	letter-spacing: .05em;
+}
+.shop-closures-ship {
+	margin: 8px 0 14px;
+	font-weight: 600;
+}
+.shop-closures-ship--block {
+	padding: 10px 14px;
+	border-left: 4px solid currentColor;
+	background: rgba(0, 0, 0, .03);
+}
